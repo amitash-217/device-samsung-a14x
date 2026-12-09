@@ -18,7 +18,7 @@
 $(call inherit-product, device/samsung/a14x/device.mk)
 
 # Device identifier. This must come after all inclusions
-PRODUCT_NAME := lineage_a14x
+PRODUCT_NAME := derpfest_a14x
 PRODUCT_DEVICE := a14x
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-A146B

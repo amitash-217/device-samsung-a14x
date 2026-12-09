@@ -27,6 +27,7 @@ BOARD_NAME := SRPVG28A003
 
 # Kernel
 TARGET_KERNEL_CONFIG := a14x_defconfig
+KERNEL_ARCH := arm64
 
 # Kernel modules
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules.load))
